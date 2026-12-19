@@ -45,3 +45,18 @@ Always read each source's terms first.
 ## Limits / next
 No departure times, seat availability, date-specific prices, or booking. Hidden-city ticketing is intentionally excluded (violates airline terms).
 See `docs/HANDOFF.md` for the roadmap and API contract.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["Tri-compare-by-tabz"]
+    root --> n0["src/ (13 files): Core source"]
+    root --> n1["docs/ (5 files): Documentation"]
+    root --> n2["data/ (2 files): Datasets"]
+    root --> n3["tests/ (1 files): Automated tests"]
+    root --> n4[".nojekyll: Project file"]
+    root --> n5["index.html: Web application entry page"]
+```
