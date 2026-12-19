@@ -1,4 +1,4 @@
-import difflib, json, math, re
+import difflib, json, math
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data"

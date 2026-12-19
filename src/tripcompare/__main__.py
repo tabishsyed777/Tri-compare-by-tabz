@@ -1,4 +1,4 @@
-import json, sys
+import sys
 from .service import search
 
 q = " ".join(sys.argv[1:]) or "Akola to Mumbai cheapest"

@@ -1,5 +1,4 @@
 """Single entry point used by CLI, web server, and any future frontend/LLM tool."""
-from datetime import date as Date
 
 from .deeplinks import links_for
 from .nlp import parse
